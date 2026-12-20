@@ -1,0 +1,6 @@
+{
+  "name": "Daymark",
+  "description": "A Material You Android home screen countdown widget and companion app with live day counts, dynamic wallpaper theming, and automatic midnight updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Daymark</string>
+    <string name="widget_description">Live day countdown to your chosen target date with Material You theming and automatic midnight refresh.</string>
+    <string name="widget_label">Day Countdown</string>
+
+    <!-- Countdown states -->
+    <string name="countdown_today">Today</string>
+    <string name="countdown_passed">Passed</string>
+    <string name="countdown_day_left">day left</string>
+    <string name="countdown_days_left">days left</string>
+    <string name="countdown_day_since">day since</string>
+    <string name="countdown_days_since">days since</string>
+    <string name="countdown_tomorrow">Tomorrow</string>
+    <string name="countdown_yesterday">Yesterday</string>
+    <string name="countdown_it_is_here">The day is here</string>
+    <string name="countdown_event_passed">Event passed</string>
+    <string name="countdown_tap_to_configure">Tap to set date</string>
+    <string name="countdown_not_set">No date set</string>
+
+    <!-- Configuration screen -->
+    <string name="config_title_new">Set Countdown</string>
+    <string name="config_title_edit">Edit Countdown</string>
+    <string name="config_event_label">Event label (optional)</string>
+    <string name="config_event_placeholder">e.g. Tokyo Trip, Launch Day, Anniversary</string>
+    <string name="config_clear_label">Clear event label</string>
+    <string name="config_target_date_section">Target date</string>
+    <string name="config_past_behavior_section">When date has passed</string>
+    <string name="config_past_mode_since">Count days since</string>
+    <string name="config_past_mode_passed">Show \"Passed\"</string>
+    <string name="config_quick_tomorrow">Tomorrow</string>
+    <string name="config_quick_week">+7 days</string>
+    <string name="config_quick_month">+30 days</string>
+    <string name="config_quick_hundred">+100 days</string>
+    <string name="config_save_widget">Save to Widget</string>
+    <string name="config_save_countdown">Save Countdown</string>
+    <string name="config_cancel">Cancel</string>
+    <string name="config_preview_label">LIVE WIDGET PREVIEW</string>
+    <string name="config_back">Navigate back</string>
+
+    <!-- Companion Home Screen -->
+    <string name="home_subtitle">Live home screen day countdowns</string>
+    <string name="home_midnight_sync">Auto-refreshes at midnight</string>
+    <string name="home_add_widget_cta">Add Widget to Home Screen</string>
+    <string name="home_pin_not_supported">Long-press your home screen, open Widgets, and drag Daymark onto your home screen.</string>
+    <string name="home_pin_requested">Widget placement requested on your home screen.</string>
+    <string name="home_active_widgets_section">Home Screen Widgets</string>
+    <string name="home_preview_section">Widget Preview</string>
+    <string name="home_size_compact">2×1</string>
+    <string name="home_size_square">2×2</string>
+    <string name="home_size_wide">4×2</string>
+    <string name="home_edit_button">Edit</string>
+    <string name="home_delete_button">Delete countdown</string>
+    <string name="home_new_countdown">New Countdown</string>
+    <string name="home_empty_title">Mark a day worth counting down to</string>
+    <string name="home_empty_body">Add a Daymark widget to your home screen or create a countdown here. Tapping any widget opens the date picker anytime.</string>
+    <string name="home_widget_badge">Home Widget</string>
+    <string name="home_saved_badge">Preview</string>
+    <string name="home_refresh_now">Sync widgets now</string>
+    <string name="home_synced_snackbar">All widgets synced to today\'s date</string>
+    <string name="home_horizon_content_desc">Sunlit minimalist horizon illustration</string>
+</resources>
